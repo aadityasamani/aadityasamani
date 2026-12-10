@@ -1,67 +1,85 @@
-<h1 align="center">Hey there! 👋 I'm Aaditya Samani</h1>
-<h3 align="center">A Full-stack web developer from India 🚀, passionate about learning and excited to explore new fields in tech.</h3>
+## Hi, I'm Aaditya 👋
 
-- 🎓 **2nd-year Diploma student** in **Computer Engineering**, building solid CS fundamentals.
+📍 Jamnagar, India · Backend and full-stack developer
 
-- 🔭 I’m currently working on **FlightMode – a productivity app tracker based on transport theme.**
+> I build useful software, from product interfaces to the systems behind them.
 
-- 🌱 Currently diving into **Machine Learning, Cloud Computing, Software Engineering Fundamentals and much more...**
+Currently exploring **machine learning, AI, and agentic workflows**. Previously, I worked as a **Backend Developer Intern at Reincrew.ai**, contributing to an AI hiring platform.
 
-- 💻 Looking to collaborate on **open-source web apps or full-stack tools that solve real problems.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aadityasamani) [![Email](https://img.shields.io/badge/Email-444?style=flat-square&logo=gmail&logoColor=white)](mailto:aaditya.samani.official@gmail.com)
 
-- 📫 How to reach me: **aaditya.samani.official@gmail.com** or on **[LinkedIn](https://linkedin.com/in/aadityasamani)**
+## ⚡ Featured work
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/aadityasamani" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aadityasamani" height="30" width="40" />
-  </a>&nbsp;
-  <a href="https://instagram.com/aaditya_samani" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aaditya_samani" height="30" width="40" />
-  </a>
+<table>
+<tr>
+<td width="33%" valign="top"><h3><img src="https://raw.githubusercontent.com/aadityasamani/aadityasamani/main/assets/little-sunshine.png" width="30" height="30" align="absmiddle" alt="" />&nbsp; Little Sunshine</h3></td>
+<td width="33%" valign="top"><h3><img src="https://raw.githubusercontent.com/aadityasamani/aadityasamani/main/assets/quizshield.png" width="30" height="30" align="absmiddle" alt="" />&nbsp; QuizShield</h3></td>
+<td width="33%" valign="top"><h3><img src="https://raw.githubusercontent.com/aadityasamani/aadityasamani/main/assets/formai.png" width="30" height="30" align="absmiddle" alt="" />&nbsp; FormAI</h3></td>
+</tr>
+<tr>
+<td valign="top">Responsive preschool website with an animated GSAP hero, scroll-stacking sections, and SEO setup.</td>
+<td valign="top">Anti-cheat quiz platform used in a real classroom. Includes tab-switch detection, per-student suspicion scores, and a teacher dashboard.</td>
+<td valign="top">Turns plain-English prompts into Google Forms, with a bring-your-own-key option for Groq.</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+<img src="https://img.shields.io/badge/Vercel-333333?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</td>
+<td valign="top">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-404040?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/JWT-D63AFF?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</td>
+<td valign="top">
+<img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square&logo=groq&logoColor=white" alt="Groq API" />
+<img src="https://img.shields.io/badge/Google_Forms_API-7248B9?style=flat-square&logo=googleforms&logoColor=white" alt="Google Forms API" />
+<img src="https://img.shields.io/badge/Google_Drive_API-4285F4?style=flat-square&logo=googledrive&logoColor=white" alt="Google Drive API" />
+</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://littlesunshinepreschool.co.in/"><img src="https://img.shields.io/badge/Check_it_out-2ea043?style=for-the-badge" alt="Check out Little Sunshine" /></a></td>
+<td valign="top"><a href="https://quiz-shield-app.vercel.app/"><img src="https://img.shields.io/badge/Check_it_out-2ea043?style=for-the-badge" alt="Check out QuizShield" /></a></td>
+<td valign="top"><a href="https://formai-gen.vercel.app/"><img src="https://img.shields.io/badge/Check_it_out-2ea043?style=for-the-badge" alt="Check out FormAI" /></a></td>
+</tr>
+</table>
+
+## A little about my work
+
+At **Reincrew.ai** (July–September 2026), I contributed to backend systems for an AI interview and hiring platform: candidate sessions, evaluation queues, scheduling, invitations, and adaptive interviews.
+
+- Reduced API-mode question latency from **about 60 seconds to 22 seconds**.
+- Load-tested up to **500 simulated sessions**, reaching **269 RPS** at p95 **196ms**.
+- Audited **16 security findings**, including **5 critical** issues.
+- Built bulk scheduling for **1,000+ candidates** and LLM provider failover.
+
+## 🧰 Tools I build with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,tailwind,python,c,mongodb,postgres,supabase,cloudflare,git,vercel&perline=7" alt="JavaScript, TypeScript, Node.js, Express, React, Tailwind CSS, Python, C, MongoDB, PostgreSQL, Supabase, Cloudflare, Git, and Vercel" />
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
+<p>
+<b>Also used:</b>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+<img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" alt="Clerk" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square&logo=openrouter&logoColor=white" alt="OpenRouter" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" alt="Groq" />
+<img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=aadityasamani&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+## 📈 GitHub activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aadityasamani&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aadityasamani/aadityasamani/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aadityasamani/aadityasamani/output/github-snake.svg" />
+  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/aadityasamani/aadityasamani/output/github-snake.svg" />
+</picture>
+
+---
+
+<sub>Open to thoughtful collaborations and practical open-source projects. <a href="https://linkedin.com/in/aadityasamani">Say hello.</a></sub>
